@@ -1,6 +1,6 @@
 # Welcome to the Docs wiki!
 This wiki will guide you through from setting up the workspace and cloning the repository. 
-## :warning: Prerequisite
+## ⚠️ Prerequisite
 * [Github account](https://github.com/)
 * [Nodejs](https://nodejs.org/en)
 * [Git](https://git-scm.com/)
