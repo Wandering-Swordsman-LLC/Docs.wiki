@@ -8,11 +8,13 @@ Install it from [here](https://nodejs.org/en). If it asks to also install [choco
 Install it from [here](https://git-scm.com/). If it asks for default branch name, change it into `main` (optional, you can leave it as master branch)
 
 # Install VSCode
-Install it from [here](https://code.visualstudio.com/). Install the following extensions
-### You MUST install the following extenions
+Install it from [here](https://code.visualstudio.com/). Install the following extensions 
+
+**You MUST install the following extenions**
 * [eslint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 * [prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
-### It is OPTIONAL to install these extensions 
+
+***It is OPTIONAL to install these extensions** 
 * [rojo](https://marketplace.visualstudio.com/items?itemName=evaera.vscode-rojo)
 * [roblox-ts](https://marketplace.visualstudio.com/items?itemName=Roblox-TS.vscode-roblox-ts)
 * [flamework](https://marketplace.visualstudio.com/items?itemName=flamework.flamework-vscode)
