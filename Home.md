@@ -3,7 +3,7 @@
 * [Nodejs](https://nodejs.org/en)
 * [Git](https://git-scm.com/)
 * [VSCode](https://code.visualstudio.com/)
-
+* [Rokit](https://github.com/rojo-rbx/rokit)
 ---
 
 # 📚 Stack
