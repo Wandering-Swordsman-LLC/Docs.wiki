@@ -21,7 +21,7 @@ Install it from [here](https://code.visualstudio.com/). Install the following ex
 # Install Rokit
 ### Macbook & Linux 
 Run the automated installer script in your terminal:
-`curl -sSf https://raw.githubusercontent.com/rojo-rbx/rokit/main/scripts/install.sh | bash`
+```bash curl -sSf https://raw.githubusercontent.com/rojo-rbx/rokit/main/scripts/install.sh | bash```
 ### Windows
 Download and run* rokit.exe from the [latest release](https://github.com/rojo-rbx/rokit/releases/latest) page - this will automatically install Rokit.
 * Make sure to run rokit.exe directly, by double-clicking it in the File Explorer, for automatic installation to be triggered.
