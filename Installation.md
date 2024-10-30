@@ -25,5 +25,5 @@ Run the automated installer script in your terminal:
 ### Windows
 Download and run* rokit.exe from the [latest release](https://github.com/rojo-rbx/rokit/releases/latest) page - this will automatically install Rokit.
 * Make sure to run rokit.exe directly, by double-clicking it in the File Explorer, for automatic installation to be triggered.
-If it pops up a blue screen warning you it might be potentially unsafe software. Press `more info` under the big text and you should see a button called run anyway.
-After installing, you should restart your laptop because windows sucks
+* If it pops up a blue screen warning you it might be potentially unsafe software. Press `more info` under the big text and you should see a button called run anyway.
+* After installing, you should restart your laptop because windows sucks
