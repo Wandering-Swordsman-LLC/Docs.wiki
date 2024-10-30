@@ -7,6 +7,16 @@ Install it from [here](https://nodejs.org/en). If it asks to also install [choco
 # Install Git
 Install it from [here](https://git-scm.com/). If it asks for default branch name, change it into `main` (optional, you can leave it as master branch)
 
+# Install GH
+* Install it from [here](https://cli.github.com/). 
+* Open a new terminal, type in 
+```bash
+gh auth login
+```
+* Use arrow keys to toggle options, press enter to confirm
+* Choose `Github.com`, `HTTPS`, `Login with a web browser`
+* Paste your code, and you should be done!
+
 # Install VSCode
 Install it from [here](https://code.visualstudio.com/). Install the following extensions 
 
@@ -14,7 +24,7 @@ Install it from [here](https://code.visualstudio.com/). Install the following ex
 * [eslint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 * [prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 
-***It is OPTIONAL to install these extensions** 
+**It is OPTIONAL to install these extensions** 
 * [rojo](https://marketplace.visualstudio.com/items?itemName=evaera.vscode-rojo)
 * [roblox-ts](https://marketplace.visualstudio.com/items?itemName=Roblox-TS.vscode-roblox-ts)
 * [flamework](https://marketplace.visualstudio.com/items?itemName=flamework.flamework-vscode)
